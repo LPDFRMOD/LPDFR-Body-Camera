@@ -1,0 +1,31 @@
+LPDFR Body Camera: license
+==========================
+
+Copyright (c) 2026 LPDFRMOD. All rights reserved.
+
+LPDFR Body Camera is free to use. It is not open source.
+
+You may:
+- download it from https://github.com/LPDFRMOD/LPDFR-Body-Camera and play with it, on as many of your own PCs as you like;
+- make videos, streams and screenshots with it, and earn money with those;
+- keep a backup copy for yourself;
+- share the link to the page above, anywhere.
+
+You may not, unless LPDFRMOD agrees in writing:
+- upload it or parts of it anywhere else, or put it in a mod pack, an installer or another mod (share the link instead);
+- sell it, or ask money for the download or for access to it;
+- change it and share the result, or take its model, its sounds or its code for something else;
+- take it apart (decompile or disassemble it), except where the law lets you do that no matter what a license says;
+- say you made it, or take these notices out.
+
+Your own settings are yours: change the settings file as you like.
+
+Some parts were made by others and stay under their own licenses. THIRD-PARTY.md lists them. Nothing here takes away a
+right those licenses give you.
+
+It comes as it is, without any warranty. You use it at your own risk. As far as the law allows, LPDFRMOD isn't liable for
+anything that goes wrong because of it, such as a crash or a lost save.
+
+If you break these rules, your permission to use it ends.
+
+Not affiliated with Axon Enterprise, Rockstar Games or Take-Two Interactive.
