@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="images/banner.jpg" alt="LPDFR Body Camera: a camera on your officer’s chest, for GTA VI story mode" width="100%">
+</p>
+
+<p align="center">
   <a href="https://github.com/LPDFRMOD/LPDFR-Body-Camera/releases/latest"><b>⬇ Download</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#the-menu">Menu</a> ·
@@ -23,14 +27,32 @@ like an Axon Body 4.
 ## What it does
 
 - **You wear it.** A real 3D camera on your officer's chest, with a light ring that blinks red while it records.
+
+<p align="center">
+  <img src="images/angles.jpg" alt="The body camera from the front, at an angle, from the side and from the back" width="100%">
+  <br><sub>The camera’s 3D model. Rendered outside the game.</sub>
+</p>
+
 - **It records by itself**: on the way to a call and on scene, on traffic stops, with someone detained or in custody, in a
   pursuit and in a 10-99. It stops 30 seconds after it's over. You can also record the whole shift, or only when you press it.
 - **Its button.** Your officer reaches up and presses it: two quick taps to start the camera, one long press to stop it.
 - **Its tones.** Two short tones and two short buzzes when it starts, the same again every two minutes so you know it's still
   recording, and one long tone when it stops. Your controller vibrates with it. Stealth mode turns all of it off, and the light
   too.
+
+<p align="center">
+  <img src="images/tones.jpg" alt="Two taps start it, with two short tones and two short buzzes. The same again every two minutes. A long press stops it, with one long tone" width="100%">
+  <br><sub>The tones as you hear them, drawn from the sounds in the plugin.</sub>
+</p>
+
 - **Its stamp.** While it records, the top right corner of your screen shows the date and time, and the camera's name and serial
   number, like real body camera footage. On foot, and in vehicles too if you want.
+
+<p align="center">
+  <img src="images/stamp.jpg" alt="A traffic stop at night with the date, the time and the camera’s name in the top right corner" width="100%">
+  <br><sub>The stamp as the plugin draws it. The picture under it is our own, not from the game.</sub>
+</p>
+
 - **Put it where you want it.** Zoom in on your officer and drag the camera to its place. Each uniform keeps its own.
 
 It doesn't save any video. To keep a clip, record your screen as you always do.
@@ -106,6 +128,11 @@ you change them.
 
 Go on duty, get out of your car, and choose **Move the camera**. The view zooms in on your officer. The three arrows on the
 camera are the ways it can go.
+
+<p align="center">
+  <img src="images/move-the-camera.jpg" alt="The camera up close with three arrows on it, and the buttons to move and turn it" width="100%">
+  <br><sub>The arrows and buttons as the plugin draws them, over the camera’s 3D model.</sub>
+</p>
 
 **Mouse**
 
