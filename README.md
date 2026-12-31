@@ -83,7 +83,7 @@ The mod loader is what shows the camera on your chest. Without it, everything el
 
 1. **Update ViceHook**, even if you already have one: download `ViceHook-<version>-windows-x64.zip`, and copy **`bin\ViceHook.dll`**
    from it into your `mods` folder, over the old one.
-2. Install or update **LPDFR**: copy `LPDFR.asi` into the same `mods` folder, and its `cards` folder into `mods\\lpdfr`.
+2. Install or update **LPDFR**: copy `LPDFR.asi` into the same `mods` folder, and its `cards` folder into `mods\lpdfr`.
 3. Download **`vicerpf_mods.dll`** and put it in the same `mods` folder. Do you have 0.2.8 or newer already? Keep yours.
 4. Download **`LPDFR-Body-Camera-1.0.1.zip`** from the [releases page](https://github.com/LPDFRMOD/LPDFR-Body-Camera/releases/latest),
    and copy the two folders in it, **`lpdfr`** and **`loose`**, into your `mods` folder. If Windows asks, let it merge the folders.
